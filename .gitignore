@@ -13,3 +13,4 @@ venv/
 backend/.env
 backend/credentials/
 .pio/
+node_modules/
