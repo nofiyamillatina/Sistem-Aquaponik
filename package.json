@@ -1,0 +1,12 @@
+{
+  "name": "simponi-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./tailwind.input.css -o ./tailwind.generated.css --minify",
+    "build:css": "npm run build"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
